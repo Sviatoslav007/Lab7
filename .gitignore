@@ -1,0 +1,8 @@
+Tolstosheiev/
+__pycache__/
+*.pyc
+.env
+*.docx
+~$*.docx
+*.doc
+~$*.doc
